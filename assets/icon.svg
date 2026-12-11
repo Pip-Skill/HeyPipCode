@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 120 120" role="img" aria-label="HeyPipCode icon">
+  <rect width="120" height="120" rx="26" fill="#0E1116"/>
+  <g transform="translate(6 6) scale(0.9)" fill="none" stroke="#F6F7F4" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="44,34 20,60 44,86"/>
+    <polyline points="76,34 100,60 76,86"/>
+  </g>
+  <circle cx="60" cy="60" r="11" fill="#3DDC84"/>
+</svg>

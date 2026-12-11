@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="160" viewBox="0 0 640 160" role="img" aria-label="HeyPipCode">
+  <rect x="14" y="14" width="132" height="132" rx="35" fill="#0E1116"/>
+  <g transform="translate(14 14) scale(1.1)" fill="none" stroke="#F6F7F4" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="45,38 25,60 45,82"/>
+    <polyline points="75,38 95,60 75,82"/>
+  </g>
+  <circle cx="80" cy="80" r="12" fill="#3DDC84"/>
+  <text x="176" y="104" font-family="Space Grotesk, Inter, Helvetica, Arial, sans-serif" font-size="68" letter-spacing="-2" fill="#0E1116">Hey<tspan font-weight="700" fill="#16733E">Pip</tspan><tspan font-family="JetBrains Mono, Menlo, Consolas, monospace" font-size="60" font-weight="500" letter-spacing="-3">Code</tspan></text>
+</svg>

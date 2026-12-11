@@ -1,0 +1,21 @@
+{
+  "name": "heypipcode",
+  "displayName": "HeyPipCode",
+  "version": "1.0.0",
+  "description": "Code review for any language: bugs, security, performance and readability, with severity levels and a concrete fix for every finding.",
+  "author": {
+    "name": "Pip-Skill"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/Pip-Skill/HeyPipCode",
+  "repository": "https://github.com/Pip-Skill/HeyPipCode",
+  "keywords": [
+    "code-review",
+    "review",
+    "security",
+    "bugs",
+    "performance",
+    "pull-request",
+    "diff"
+  ]
+}
