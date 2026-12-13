@@ -9,7 +9,7 @@
       "name": "heypipcode",
       "source": "./",
       "description": "Code review for any language: bugs, security, performance and readability.",
-      "version": "1.0.0"
+      "version": "1.0.1"
     }
   ]
 }
